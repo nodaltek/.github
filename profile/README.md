@@ -12,7 +12,7 @@
 
 | Proyecto | Qué resuelve | Tecnología |
 | --- | --- | --- |
-| [asistencia-gps-api](https://github.com/nodaltek/asistencia-gps-api) | Control de asistencia por ubicación y Wi-Fi, con incidencias y reportes | Django, PostgreSQL |
+| asistencia-gps-api | Control de asistencia por ubicación y Wi-Fi, con incidencias y reportes | Django, PostgreSQL |
 | [gestion-escolar-web](https://github.com/nodaltek/gestion-escolar-web) | Grupos, tareas y calificaciones para alumnos, maestros y administración | React, Vite, Tailwind |
 
 Cada repositorio se prueba en GitHub Actions con cada cambio.
