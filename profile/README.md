@@ -23,4 +23,4 @@ Alcance por escrito, avances semanales y entrega documentada.
 
 ## Contacto
 
-[nodaltek.github.io](https://nodaltek.github.io) · [Facebook](https://www.facebook.com/profile.php?id=61597912869239)
+[WhatsApp 444 319 6936](https://wa.me/524443196936) · [nodaltek.github.io](https://nodaltek.github.io) · [Facebook](https://www.facebook.com/profile.php?id=61597912869239)
